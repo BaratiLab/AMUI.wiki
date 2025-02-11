@@ -1,3 +1,9 @@
+# Requirements
+
+
+1. [RedHat Account](https://sso.redhat.com)
+2. [FLOW-3D AM Linux Installation v12_u2](https://www.flow3d.com/products/flow3d-am/)
+
 # `.env` File
 
 ```
